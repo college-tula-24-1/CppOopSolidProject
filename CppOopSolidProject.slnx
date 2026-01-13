@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="CppOopSolidProject/CppOopSolidProject.vcxproj" />
+  <Project Path="CppOopSolidProject/CppOopSolidProject.vcxproj" Id="3b53c798-9765-40ae-9f83-95c90e1951bb" />
 </Solution>

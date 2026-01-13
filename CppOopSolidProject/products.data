@@ -1,0 +1,14 @@
+products: [
+product: {
+	name: Phone,
+	price: 90000,
+},
+product: {
+	name: Phone,
+	price: 90000,
+},
+product: {
+	name: Notebook,
+	price: 160000,
+},
+]
